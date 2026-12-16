@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Education | My Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.education-intro{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:35px}
+.education-intro .side-note{max-width:220px;border-left:3px solid #98785d;padding-left:15px}
+.timeline{border-left:2px solid #c9b29b;margin-left:14px;padding-left:30px}
+.education-item{position:relative;background:#fffdf9;border:1px solid #eadfd2;padding:25px;margin-bottom:25px;border-radius:10px}
+.education-item:before{content:"";position:absolute;left:-39px;top:28px;width:14px;height:14px;background:#76533c;border:4px solid #fbf8f2;border-radius:50%}
+.education-item .number{color:#98785d;font-size:13px;letter-spacing:2px;font-weight:bold}
+.education-details{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.detail{background:#f7f1e9;padding:13px;border-radius:6px;color:#65594f}
+.detail strong{display:block;color:#76533c;font-size:13px;margin-bottom:5px}
+@media(max-width:600px){.education-intro{display:block}.education-details{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">MY PORTFOLIO.</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Me</a>
+<a href="education.html" class="active">Education</a>
+<a href="activities.html">Activities & Skills</a>
+<a href="achievements.html">Achievements</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<main>
+<div class="education-intro">
+<div>
+<p class="eyebrow">My academic journey</p>
+<h1>Education & Learning.</h1>
+</div>
+<p class="side-note">Every stage of education has helped me build knowledge and prepare for the future.</p>
+</div>
+<div class="timeline">
+<section class="education-item">
+<span class="number">SECONDARY LEVEL</span>
+<h2>Secondary School Certificate (SSC)</h2>
+<p>My secondary education journey.</p>
+<div class="education-details">
+<div class="detail"><strong>Institution</strong>Holy cross Girls' High School</div>
+<div class="detail"><strong>Group</strong>Science</div>
+<div class="detail"><strong> GPA</strong>5.00</div>
+<div class="detail"><strong>Passing Year</strong>2023</div>
+</div>
+</section>
+<section class="education-item">
+<span class="number">HIGHER SECONDARY LEVEL</span>
+<h2>Higher Secondary Certificate (HSC)</h2>
+<p>My higher secondary education journey.</p>
+<div class="education-details">
+<div class="detail"><strong>Institution</strong>holy Cross College</div>
+<div class="detail"><strong>Group</strong>science</div>
+<div class="detail"><strong>GPA</strong>5.00</div>
+<div class="detail"><strong>Passing Year</strong>2025</div>
+</div>
+</section>
+<section class="education-item">
+<span class="number">UNIVERSITY LEVEL</span>
+<h2>University Education</h2>
+<p>My current higher education journey.</p>
+<div class="education-details">
+<div class="detail"><strong>Institution</strong>Bangladesh Agricultural University</div>
+<div class="detail"><strong>Degree</strong>B.sc in Bioinformatics Engineering</div>
+<div class="detail"><strong>Current Year</strong>level-1 semester-1</div>
+</div>
+</section>
+</div>
+</main>
+<footer>
+<a href="about.html">← About Me</a>
+<span>© 2026 My Portfolio</span>
+<a href="activities.html">Next: Activities →</a>
+</footer>
+</body>
+</html>

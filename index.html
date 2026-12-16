@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | My Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.hero{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:50px;min-height:520px}
+.hero-copy{max-width:620px}
+.hero-copy h1{font-size:clamp(40px,6vw,68px);line-height:1.08}
+.hero-copy h1 span{color:#98785d}
+.hero-photo{display:flex;justify-content:center;align-items:center}
+.hero-photo img{width:min(100%,340px);height:410px;object-fit:cover;border-radius:48% 48% 12px 12px;border:9px solid #eee4d8;box-shadow:18px 18px 0 #d8c4af}
+.hero-note{margin-top:26px;color:#98785d;letter-spacing:2px;font-size:12px;text-transform:uppercase}
+@media(max-width:700px){.hero{grid-template-columns:1fr;gap:25px;padding:20px 0}.hero-photo{grid-row:1}.hero-photo img{height:300px;width:250px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">MY PORTFOLIO.</div>
+<nav>
+<a href="index.html" class="active">Home</a>
+<a href="about.html">About Me</a>
+<a href="education.html">Education</a>
+<a href="activities.html">Activities & Skills</a>
+<a href="achievements.html">Achievements</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<main>
+<section class="hero">
+<div class="hero-copy">
+<p class="eyebrow">Welcome to my personal portfolio</p>
+<h1>Hello, I'm <span>FARIHA JAHAN</span>.</h1>
+<p>I am a student who enjoys learning, exploring new ideas and developing useful skills. This portfolio is a little introduction to my education, interests, activities and achievements.</p>
+<a href="about.html" class="btn">Discover More</a>
+<a href="contact.html" class="btn light">Get in Touch</a>
+<div class="hero-note">Curious mind · Continuous learner · Future focused</div>
+</div>
+<div class="hero-photo">
+<img src="photo.jpeg" alt="My portrait">
+</div>
+</section>
+</main>
+<footer>
+<span>© 2026 My Portfolio</span>
+<a href="about.html">Next: About Me →</a>
+</footer>
+</body>
+</html>
